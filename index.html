@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EagleWay Trucking Application</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+<header>
+    <img src="assets/eagleway-logo.png" alt="EagleWay Logo">
+    <h1>EagleWay Trucking Application</h1>
+</header>
+
+<form id="applicationForm">
+<label for="fullname">Full Name</label>
+<input type="text" id="fullname" name="fullname" class="fullwidth" placeholder="John Doe" required>
+
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone" placeholder="1234567890" pattern="[0-9]{10}" required>
+
+<label for="email">Email Address</label>
+<input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+<label for="nationality">Nationality</label>
+<input type="text" id="nationality" name="nationality" placeholder="American">
+
+<label for="experience">Experience (OTR 1–25 yrs)</label>
+<input type="number" id="experience" name="experience" min="1" max="25">
+
+<label for="weeklymiles">Weekly Miles</label>
+<select id="weeklymiles" name="weeklymiles">
+<option value="4000">4000</option>
+<option value="4500">4500</option>
+<option value="5000">5000</option>
+</select>
+
+<label for="eld">ELD</label>
+<input type="text" id="eld" name="eld" value="Agreed (Read Only)" readonly>
+
+<label for="schedule">Work Schedule</label>
+<select id="schedule" name="schedule">
+<option value="4on4off">4w on | 4d off</option>
+<option value="3on3off">3w on | 3d off</option>
+<option value="5on6off">5-6w on | 5-6d off</option>
+</select>
+
+<label for="experiencelevel">Experience Level / Payment</label>
+<select id="experiencelevel" name="experiencelevel">
+<option value="1-2">1-2 years</option>
+<option value="2+">2+ years</option>
+<option value="hazmat">Hazmat</option>
+</select>
+
+<label for="salary">Salary / CPM</label>
+<input type="text" id="salary" name="salary" readonly>
+
+<label for="escrow">Escrow</label>
+<input type="text" id="escrow" name="escrow" value="$2,500 ($250/week) Fully Refundable" readonly>
+
+<label for="trailer">Trailer Type</label>
+<select id="trailer" name="trailer">
+<option value="dryvan">Dry Van</option>
+<option value="reefer">Reefer</option>
+<option value="both">Dry Van & Reefer</option>
+</select>
+
+<label for="amazon">Amazon Exp</label>
+<select id="amazon" name="amazon">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+
+<label for="lastcompany">Last Company</label>
+<input type="text" id="lastcompany" name="lastcompany">
+
+<label for="zipcode">Zip Code</label>
+<input type="text" id="zipcode" name="zipcode" placeholder="OH 43085" pattern="[A-Z]{2} [0-9]{5}" maxlength="7">
+
+<label for="ready">Ready to Start</label>
+<input type="date" id="ready" name="ready">
+
+<label for="cdl">CDL Upload</label>
+<input type="file" id="cdl" name="cdl" multiple>
+
+<label for="medical">Medical Upload</label>
+<input type="file" id="medical" name="medical" multiple>
+
+<input type="submit" value="Submit Application">
+</form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
